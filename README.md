@@ -1,6 +1,6 @@
 # VIBRA-X
 
-FPGA-based industrial vibration monitoring and web supervision prototype by Hassan (@elhassanchiouchiou), Master's student in Smart Industry / Industry 4.0.
+FPGA-based industrial vibration monitoring and web supervision prototype by Elhassan (@elhassanchiouchiou), Master's student in Smart Industry / Industry 4.0.
 
 ## Public demonstration
 https://elhassanchiouchiou.github.io/vibra-x/
